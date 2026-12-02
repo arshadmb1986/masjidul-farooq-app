@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Masjidul Farooq App — Kalichanadukkam</title>
-<meta name="description" content="Free app from Masjidul Farooq, Kalichanadukkam: prayer times, Quran with Malayalam meaning, Qibla, Islamic speeches, duas and tasbih.">
+<meta name="description" content="Free app from Masjidul Farooq, Kalichanadukkam: prayer times with adhan, Quran with Malayalam meaning and Mushaf pages, dhikr reminders, Qibla, Islamic speeches, duas and tasbih.">
 <meta name="theme-color" content="#060A1C">
 <meta property="og:title" content="Masjidul Farooq App — Kalichanadukkam">
-<meta property="og:description" content="Prayer times • Quran with Malayalam meaning • Qibla • Islamic speeches. Free download for Android.">
+<meta property="og:description" content="Prayer times with adhan • Quran with Malayalam meaning & Mushaf pages • Dhikr reminders • Qibla • Islamic speeches. Free download for Android.">
 <meta property="og:image" content="https://arshadmb1986.github.io/masjidul-farooq-app/masjid.jpg">
 <meta property="og:url" content="https://arshadmb1986.github.io/masjidul-farooq-app/">
 <link rel="icon" href="icon.png">
@@ -104,6 +104,21 @@
   .btn.wa{background:#1FAA59;border-color:#1FAA59}
   .btn:hover{filter:brightness(1.1)}
 
+  .card .new{display:inline-block;font-size:10px;font-weight:700;letter-spacing:1px;color:var(--night);background:linear-gradient(135deg,var(--gold-soft),var(--gold));border-radius:8px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+
+  /* screenshots */
+  .shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 20px 26px;margin:0 -20px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+  .shot{flex:none;width:min(62vw,236px);scroll-snap-align:center;text-align:center;margin:0}
+  .shot .ph{border-radius:34px;padding:7px;background:linear-gradient(145deg,#2a2f45,#0b0e1c);box-shadow:0 0 0 1px rgba(255,255,255,.12),0 18px 50px rgba(0,0,0,.55)}
+  .shot img{display:block;width:100%;aspect-ratio:393/852;object-fit:cover;border-radius:28px;background:var(--navy)}
+  .shot figcaption{margin-top:12px;font-size:13.5px;font-weight:600}
+  .shot figcaption span{display:block;font-weight:400;font-size:12px;color:var(--dim)}
+  .shots-hint{text-align:center;font-size:12px;color:var(--dim)}
+
+  .news{max-width:680px;margin:0 auto;display:grid;gap:10px}
+  .news li{list-style:none;background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:13px 16px;font-size:14px}
+  .news li b{color:var(--gold-soft)}
+
   .cta{text-align:center;padding-bottom:40px}
   footer{text-align:center;padding:30px 20px 50px;color:var(--dim);font-size:12px;border-top:1px solid var(--line)}
   footer .ar{font-size:24px;color:var(--gold-soft)}
@@ -123,11 +138,11 @@
     <h1 class="name fade" style="animation-delay:.35s">MASJIDUL FAROOQ</h1>
     <div class="place fade" style="animation-delay:.5s">Kalichanadukkam</div>
     <div class="place-ml ml fade" style="animation-delay:.6s">മസ്ജിദുൽ ഫാറൂഖ് • കാലിച്ചാനടുക്കം</div>
-    <p class="tag fade" style="animation-delay:.75s">Prayer times, the Quran with Malayalam meaning, Qibla and Islamic speeches — in one free app.</p>
+    <p class="tag fade" style="animation-delay:.75s">Prayer times with the adhan, the Quran with Malayalam meaning and real Mushaf pages, dhikr reminders, Qibla and Islamic speeches — in one free app.</p>
     <div class="fade" style="animation-delay:.9s">
       <a class="install" href="https://github.com/arshadmb1986/masjidul-farooq-app/releases/latest/download/MasjidulFarooq.apk" download>
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 0 0-.83.22l-1.88 3.24a11.43 11.43 0 0 0-8.94 0L5.65 5.67a.643.643 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
-        <span><b>Install for Android</b><small>Free • v1.0.1 • 64 MB</small></span>
+        <span><b>Install for Android</b><small>Free • v1.0.2 • 64 MB</small></span>
       </a>
       <div class="meta">ആൻഡ്രോയ്ഡ് ഫോണിൽ ഇൻസ്റ്റാൾ ചെയ്യാൻ മുകളിലെ ബട്ടൺ അമർത്തുക</div>
       <div class="ios-note">📱 iPhone version is coming soon. Open this page on an Android phone to install.</div>
@@ -135,17 +150,49 @@
   </div>
 </header>
 
+<section id="screens">
+  <div class="orn"><i></i><span></span><i></i></div>
+  <h2>See the app</h2>
+  <p class="sub">Swipe to see more →</p>
+  <div class="shots">
+    <figure class="shot"><div class="ph"><img src="shots/1_prayer.jpg" alt="Prayer times screen with next-prayer countdown" loading="lazy"></div><figcaption>Prayer times<span>Live countdown & adhan</span></figcaption></figure>
+    <figure class="shot"><div class="ph"><img src="shots/2_mushaf_paper.jpg" alt="Quran on a paper Mushaf page" loading="lazy"></div><figcaption>Mushaf pages<span>Like a printed Quran</span></figcaption></figure>
+    <figure class="shot"><div class="ph"><img src="shots/3_quran_malayalam.jpg" alt="Quran verse by verse with Malayalam meaning" loading="lazy"></div><figcaption>Malayalam meaning<span>Verse by verse</span></figcaption></figure>
+    <figure class="shot"><div class="ph"><img src="shots/4_mushaf_black.jpg" alt="Quran page in Night Black theme" loading="lazy"></div><figcaption>Night reading<span>True black page theme</span></figcaption></figure>
+    <figure class="shot"><div class="ph"><img src="shots/5_quran_list_white.jpg" alt="Surah list in the white theme" loading="lazy"></div><figcaption>Light or dark<span>5 app themes</span></figcaption></figure>
+    <figure class="shot"><div class="ph"><img src="shots/6_themes_sand.jpg" alt="Theme settings" loading="lazy"></div><figcaption>Your style<span>Themes, fonts & layout</span></figcaption></figure>
+    <figure class="shot"><div class="ph"><img src="shots/7_dhikr_reminders.jpg" alt="Dhikr reminder settings" loading="lazy"></div><figcaption>Dhikr reminders<span>Spoken at your times</span></figcaption></figure>
+    <figure class="shot"><div class="ph"><img src="shots/8_tasbih_goal.jpg" alt="Tasbih counter with daily goal" loading="lazy"></div><figcaption>Tasbih & daily goal<span>Track every day</span></figcaption></figure>
+  </div>
+</section>
+
+<section id="new">
+  <div class="orn"><i></i><span></span><i></i></div>
+  <h2>New in v1.0.2</h2>
+  <p class="sub ml">പുതിയതായി ചേർത്തവ</p>
+  <ul class="news">
+    <li><b>Adhan at prayer time</b> — the adhan plays when each prayer begins. Turn it on or off in Settings.</li>
+    <li><b>Dhikr reminders with voice</b> — hear “Alhamdulillah”, “SubhanAllah” and more every hour (or at times you pick), repeated 1–10 times.</li>
+    <li><b>Daily dhikr goal</b> — set how many times a day, and the tasbih counter tracks your progress.</li>
+    <li><b>Mushaf page view</b> — read the Quran on paper-style pages that follow the Madinah Mushaf page numbers.</li>
+    <li><b>Themes</b> — 5 app themes (Night, Pure Black, Pearl White, Emerald, Desert Sand) and 7 Quran page themes.</li>
+    <li><b>Quran text corrections</b> — 42 more spelling details now match the Madinah Mushaf. All 6,236 ayahs checked letter by letter and haraka by haraka against Quran.com and Tanzil.</li>
+  </ul>
+</section>
+
 <section id="features">
   <div class="orn"><i></i><span></span><i></i></div>
   <h2>Everything in one app</h2>
   <p class="sub">Made for our community — useful anywhere in the world</p>
   <div class="grid">
-    <div class="card"><div class="ic">🕌</div><h3>Prayer Times</h3><div class="ml">നമസ്കാര സമയം</div><p>Accurate times for any city, live countdown to the next prayer and reminders at every adhan. Works offline.</p></div>
-    <div class="card"><div class="ic">📖</div><h3>Quran with Malayalam</h3><div class="ml">ഖുർആൻ മലയാളം അർത്ഥസഹിതം</div><p>All 114 surahs, verified letter by letter, with Malayalam meaning and 8 beautiful Arabic fonts. English and other translations too.</p></div>
+    <div class="card"><div class="ic">🕌</div><h3>Prayer Times</h3><div class="ml">നമസ്കാര സമയം</div><p>Accurate times for any city, a live countdown to the next prayer and the adhan voice at every prayer time. Works offline.</p></div>
+    <div class="card"><div class="ic">📖</div><h3>Quran with Malayalam</h3><div class="ml">ഖുർആൻ മലയാളം അർത്ഥസഹിതം</div><p>All 114 surahs, verified letter by letter, with Malayalam meaning, 8 Arabic fonts, and paper Mushaf pages. English and other translations too.</p></div>
     <div class="card"><div class="ic">🎧</div><h3>240+ Reciters</h3><div class="ml">ഖുർആൻ പാരായണം</div><p>Listen to full surahs from famous qaris — Mishary Alafasy, Sudais, Abdul Basit and many more.</p></div>
     <div class="card"><div class="ic">🧭</div><h3>Qibla Compass</h3><div class="ml">ഖിബ്‌ല ദിശ</div><p>Find the direction of the Ka‘bah wherever you are. The phone vibrates when you face the Qibla.</p></div>
     <div class="card"><div class="ic">▶️</div><h3>Islamic Speeches</h3><div class="ml">മലയാളം & ഇംഗ്ലീഷ് പ്രഭാഷണങ്ങൾ</div><p>Latest talks from well-known Malayalam and English speakers, all in one feed.</p></div>
-    <div class="card"><div class="ic">🤲</div><h3>Duas & Tasbih</h3><div class="ml">ദുആകളും ദിക്റുകളും</div><p>Daily Ayah, everyday duas with Malayalam and English meaning, and a tasbih counter.</p></div>
+    <div class="card"><div class="ic">🔔</div><h3>Dhikr Reminders<span class="new">NEW</span></h3><div class="ml">ദിക്ർ ഓർമ്മപ്പെടുത്തൽ</div><p>A voice says the dhikr you choose — every hour or at your own times — even when the app is closed.</p></div>
+    <div class="card"><div class="ic">🎨</div><h3>Themes<span class="new">NEW</span></h3><div class="ml">നിറങ്ങളും രൂപവും</div><p>Night, black, white and more. Read the Quran on cream paper, Madinah green or true black for night.</p></div>
+    <div class="card"><div class="ic">🤲</div><h3>Duas & Tasbih</h3><div class="ml">ദുആകളും ദിക്റുകളും</div><p>Daily Ayah, everyday duas with Malayalam and English meaning, and a tasbih counter with a daily goal.</p></div>
   </div>
 </section>
 
@@ -182,6 +229,7 @@
   <div class="ar">مسجد الفاروق</div>
   <div>Masjidul Farooq, Kalichanadukkam</div>
   <div style="margin-top:8px">Quran text: AlQuran.cloud • Recitations: mp3quran.net • Speeches: YouTube</div>
+  <div>Adhan recording by Andrewler, <a href="https://commons.wikimedia.org/wiki/File:Azan.ogg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (trimmed for notifications)</div>
 </footer>
 
 <div class="toast" id="toast">Link copied ✓</div>
@@ -208,7 +256,7 @@
   if (/iPhone|iPad|iPod/.test(navigator.userAgent)) document.body.classList.add('is-ios');
   // share
   const url = 'https://arshadmb1986.github.io/masjidul-farooq-app/';
-  const msg = 'Masjidul Farooq, Kalichanadukkam app 🕌\nPrayer times • Quran with Malayalam meaning • Qibla • Islamic speeches\nDownload free: ' + url;
+  const msg = 'Masjidul Farooq, Kalichanadukkam app 🕌\nPrayer times with adhan • Quran with Malayalam meaning • Dhikr reminders • Qibla • Islamic speeches\nDownload free: ' + url;
   document.getElementById('wa').href = 'https://wa.me/?text=' + encodeURIComponent(msg);
   document.getElementById('copy').onclick = async () => {
     try { await navigator.clipboard.writeText(url); } catch (_) {}
